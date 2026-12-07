@@ -1,5 +1,17 @@
 # nix-rtk
 
+> **Deprecated (2026-12-07):** this flake is retired and the repo is
+> archived. [llm-agents.nix](https://github.com/numtide/llm-agents.nix)
+> provides the `rtk` package, and the single-file home-manager hook
+> module that lived here is now inlined in
+> `deepwatrcreatur/nix-clan-homelab` at
+> `modules/_hm/workstation-developer/rtk-hooks.nix` (llm-agents ships no
+> HM module, and one file did not justify a separate flake). Existing
+> pins keep fetching this repo at their locked revisions — archiving
+> does not affect git fetches — but no further updates will land here.
+> For new configurations, copy that module file and pass it your
+> llm-agents `rtk` package.
+
 Home-manager module for RTK hook integration with AI coding agents.
 
 **Companion to [numtide/llm-agents.nix](https://github.com/numtide/llm-agents.nix)** - this flake provides declarative hook management, while llm-agents.nix provides the packages.
